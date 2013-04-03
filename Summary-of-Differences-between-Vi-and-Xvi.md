@@ -1,7 +1,3 @@
-<H1 ALIGN=CENTER>
-Summary of Differences between Vi and Xvi
-</H1>
-
 <P ALIGN=CENTER><I>
 Chris Downey<BR>
 John Downey</I>
