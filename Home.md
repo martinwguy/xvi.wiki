@@ -10,7 +10,7 @@ horizontal status lines on character mode displays and the windows may
 represent different files being edited, or different views on to the
 same file.
 
-Xvi is the vi clone with the smallest program size and memory use.
+Xvi is the full-feature vi clone with the smallest program size and memory use.
 
 Program size under x86 Linux:
 
