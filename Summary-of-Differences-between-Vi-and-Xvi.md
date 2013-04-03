@@ -182,7 +182,7 @@ by a filename, which will be edited in the new buffer.
 create a new window onto the current buffer by
 splitting the current window in half.
 The two resulting windows are similar to
-.I viewports
+<I>viewports</I>
 on to a single editing buffer,
 in that changes made in one window are reflected in the other one.
 <DT>
