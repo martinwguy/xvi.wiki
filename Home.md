@@ -1,9 +1,6 @@
-
 # xvi
 
-_by Chris Downey and John Downey_
-
-Xvi is a portable multi-window version of the UNIX editor `vi',
+Xvi is a portable multi-window version of the UNIX editor `vi' by Chris Downey and John Downey,
 derived from "STEVIE" in the 1980s.
 
 The program was originally developed for the Atari ST,
