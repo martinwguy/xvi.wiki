@@ -34,7 +34,7 @@ important ones.
 You can download the source code from [GitHub](http://github.com/martinwguy/xvi)
 
 ## Third-party executables and old source code
-See the [[Contrib]] page.
+See the [[xvi executables on the web]] page.
 
 ## Fame
 xvi is mentioned in
