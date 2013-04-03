@@ -1,5 +1,3 @@
-# xvi
-
 Xvi is a portable multi-window version of the UNIX editor `vi' by Chris Downey and John Downey,
 derived from "STEVIE" in the 1980s.
 
