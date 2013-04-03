@@ -1,7 +1,3 @@
-<H1 align=center>
-xvi executables on the web
-</H1>
-
 Third-party binaries and unofficial ports have sprung up.
 At the time of writing they are mostly for the early version.
 I have tried to contact all maintainers, and encourage people
