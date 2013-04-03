@@ -1,11 +1,8 @@
-# xvi at github.com
 
-_by_
-_Chris Downey_
-_John Downey_
+# xvi
 
-Migrated from [sourceforge](http://sourceforge.het/projects/xvi)
----
+_by Chris Downey and John Downey_
+
 Xvi is a portable multi-window version of the UNIX editor `vi',
 derived from "STEVIE" in the 1980s.
 
