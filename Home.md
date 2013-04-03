@@ -21,6 +21,8 @@ Program size under x86 Linux:
     vile    389660   5920  41004   436584   3116 KB
     vim    1196120  67820  24408  1288348   6412 KB
 
+There are two smaller vi's: "iv" and the one built into busybox, but they only implement the basic commands.
+
 ## Other documents
 The source tarball contains the following documents; I have only included here the most
 important ones.
