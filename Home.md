@@ -26,15 +26,15 @@ Program size under x86 Linux:
 ## Other documents
 The source tarball contains the following documents; I have only included here the most
 important ones.
-* [Summary of Differences between Vi and Xvi]
-* [Notes] on the Xvi Source Code
-* The UNIX [Manual] page for xvi, which contains the "Summary of differences".
+* [[Summary of Differences between Vi and Xvi]]
+* [[Notes on the Xvi Source Code]]
+* The [[UNIX Manual page for xvi]], which contains the "Summary of differences".
 
 ## Source code
 You can download the source code from [GitHub](http://github.com/martinwguy/xvi)
 
 ## Third-party executables and old source code
-See the [Contrib] page.
+See the [[Contrib]] page.
 
 ## Fame
 xvi is mentioned in
