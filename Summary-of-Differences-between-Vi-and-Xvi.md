@@ -92,8 +92,7 @@ and probably won't be:
 while these parameters may well be implemented at some point:
 <P>
 <TABLE BORDER=0 ALIGN=CENTER WIDTH=75%>
-<TR><TD WIDTH=25%><B>ada<B> <TD WIDTH=25%><B>lisp</B> <TD WIDTH=25%><B>redraw</B>
-<TR><TD><B>autowrite</B>	<TD><B>scroll</B>	<TD><B>warn</B>
+<TR><TD WIDTH=25%><B>autowrite</B>	<TD WIDTH=25%><B>scroll</B>	<TD WIDTH=25%><B>warn</B>
 <TR><TD><B>errorbells</B>	<TD><B>sourceany</B>	<TD><B>writeany</B>
 </TABLE>
 
