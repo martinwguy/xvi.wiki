@@ -1,1 +1,4 @@
-http://martinwguy.github.io/xvi
+Most into on xvi is here: http://martinwguy.github.io/xvi
+
+There are just a few pages of scribbled notes here:
+* [[VSC]], on running xvi under the OpenGroup's POSIX Conformance test suite
