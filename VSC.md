@@ -1,3 +1,4 @@
+Here are my notes made when I ran xvi agaist the OpenGroup's VSC POSIX test suite.
 ```
 #! /bin/sh
 
