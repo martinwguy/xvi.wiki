@@ -1,4 +1,5 @@
-Here are my notes on hoe to run xvi agaist the OpenGroup's VSC POSIX test suite.
+Here are the notes I made while trying to run xvi under
+the OpenGroup's VSC POSIX test suite.
 ```
 #! /bin/sh
 
@@ -177,5 +178,6 @@ martin    5571430  0.0  0.0 1632  520 pts/11 A    03:22:34  0:00 sh vi_01.ex
 martin   10027680  0.0  0.0  104  156 pts/11 A    03:22:34  0:00 ga05 system vi
 martin    8716766  0.9  0.0  424  636 pts/11 A    03:22:34 12:05 vi 
 
-and again running "ga05 popen vi" due to a bug in xvi. If you kill vi in the three tests where this happens, the test runs to completion.
+and again running "ga05 popen vi" due to a bug in xvi.
+If you kill vi in the three tests where this happens, the test runs to completion.
 ```
